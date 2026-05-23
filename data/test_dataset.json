@@ -1,0 +1,17 @@
+[
+  {"texto":"Meu pedido atrasou e preciso dele hoje, vocês conseguem verificar?","tipo_esperado":"reclamacao","urgencia_esperada":"alta","palavras_chave":["pedido","atraso","suporte"]},
+  {"texto":"O fone chegou com defeito no lado esquerdo.","tipo_esperado":"reclamacao","urgencia_esperada":"media","palavras_chave":["produto","defeito"]},
+  {"texto":"Como funciona a política de devolução da TechStore?","tipo_esperado":"duvida","urgencia_esperada":"baixa","palavras_chave":["devolução","política"]},
+  {"texto":"Vocês entregam notebook no sábado?","tipo_esperado":"duvida","urgencia_esperada":"baixa","palavras_chave":["entrega"]},
+  {"texto":"Parabéns pelo atendimento, a compra foi excelente.","tipo_esperado":"elogio","urgencia_esperada":"baixa","palavras_chave":["obrigada","feedback"]},
+  {"texto":"Amei a rapidez da entrega do meu mouse.","tipo_esperado":"elogio","urgencia_esperada":"baixa","palavras_chave":["entrega","feedback"]},
+  {"texto":"Sugiro que vocês tenham rastreamento em tempo real no app.","tipo_esperado":"sugestao","urgencia_esperada":"baixa","palavras_chave":["sugestão","melhoria"]},
+  {"texto":"Seria bom melhorar o filtro de busca por preço no site.","tipo_esperado":"sugestao","urgencia_esperada":"baixa","palavras_chave":["melhoria","site"]},
+  {"texto":"Fui cobrado duas vezes no mesmo pedido, preciso de ajuda agora.","tipo_esperado":"reclamacao","urgencia_esperada":"alta","palavras_chave":["cobrança","pedido"]},
+  {"texto":"Qual é o prazo de garantia para teclado mecânico?","tipo_esperado":"duvida","urgencia_esperada":"baixa","palavras_chave":["garantia","produto"]},
+  {"texto":"O carregador que comprei não funciona e quero trocar.","tipo_esperado":"reclamacao","urgencia_esperada":"media","palavras_chave":["troca","produto"]},
+  {"texto":"Obrigado, resolveram meu problema muito rápido.","tipo_esperado":"elogio","urgencia_esperada":"baixa","palavras_chave":["obrigado","feedback"]},
+  {"texto":"Poderiam adicionar opção de retirada na loja?","tipo_esperado":"sugestao","urgencia_esperada":"baixa","palavras_chave":["retirada","loja"]},
+  {"texto":"Posso alterar o endereço depois que finalizei a compra?","tipo_esperado":"duvida","urgencia_esperada":"baixa","palavras_chave":["endereço","pedido"]},
+  {"texto":"Minha entrega aparece como concluída, mas não recebi o produto.","tipo_esperado":"reclamacao","urgencia_esperada":"media","palavras_chave":["entrega","produto"]}
+]
